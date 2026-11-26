@@ -50,6 +50,19 @@ const user:{
 }
 console.log(user);
 
+const user3:{
+    name:string,
+    number:number,
+    condition:boolean
+}={
+    name:"Subham",
+    number:213,
+    condition:true
+}
+console.log(user3);
+
+//  student   teachers   admin
+
 // interface ----------same to same object (blueprint)  *****
 interface allUser{
     id:number,
@@ -72,7 +85,31 @@ console.log(admin);
 
 
 // function -------------
+// function decleration -----------
+function add(a:number,b:number){
+    return a+b
+}
+console.log(add(10,20));
 
+function sub(a:string,b:boolean){
+    console.log(a);
+    console.log(b);
+}
+sub("susanta",true)
+
+// function expression -----------------
+const multiply=(a:number,b:number)=>{
+    return a*b
+}
+console.log(multiply(5,10));
+
+function users(name:string,age?:number){
+    console.log(name);
+    console.log(age);
+}
+
+// users("susanta")
+users("susanta",21)
 
 
 
