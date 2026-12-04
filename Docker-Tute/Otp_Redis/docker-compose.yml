@@ -1,0 +1,13 @@
+services:
+  redis:
+    image: redis:7-alpine   # this is redis version
+    container_name: susanta-redis
+    ports:
+      - "6379:6379"  # port binding
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+  
+volumes:
+  redis-data:
+
