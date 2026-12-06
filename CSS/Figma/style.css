@@ -1,0 +1,64 @@
+.firstDiv{
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 30px;
+    align-items: center;
+}
+.first{
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+.list{
+    display: flex;
+    gap: 17px;
+    list-style: none;
+    font-size: 14px;
+    font-weight: 400;
+    align-items: center;
+}
+.btn{
+    height: 28px;
+    width: 100px;
+    border: none;
+    border-radius: 6px;
+    background-color: #EBEEF6;
+    color: black;
+    font-size: 12px;
+    font-weight: 400;
+}
+.number{
+    font-weight: bold;
+}
+select{
+    border: none;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 30px;
+    align-items: center;
+}
+.mylist{
+    display: flex;
+    align-items: center;
+}
+.mycart{
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+}
+.select{
+    font-weight: bold;
+}
+.nuiq{
+    color: #666666;
+}
+.btnicon{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: none;
+    
+}
